@@ -1,4 +1,4 @@
-## The bigger the challenge, the better the sprint
+<h2>The bigger the challenge, the better the sprint</h2>
 
 For example
 1, High stakes - a big problem which is likely to require considerable investment of time and money to solve. A sprint can check the direction of travel to reduce risks of heading off in the wrong direction
@@ -9,7 +9,7 @@ Helping generate good solutions, quickly
 3. Just plain stuck
 Generate a fresh approach to problem solving
 
-## Setting up the team
+<h2>Setting up the team</h2>
 Ensure a decision maker is on the team. Sell it in the following terms:
 
 # We’ll make rapid progress
@@ -28,7 +28,7 @@ The ideal team is seven people or fewer. Try to put together people who don’t 
 
 Pick a facilitator, and try to find a troublemaker. If you need extra experts, schedule them for day one. 
 
-Time and space
+<h2>Time and space </h2>
 Block five full days in the calendar
 Allow no devices in the room - it’s ok to leave to check a device 
 You’ll need:
