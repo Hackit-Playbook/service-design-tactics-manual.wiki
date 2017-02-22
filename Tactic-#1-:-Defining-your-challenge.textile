@@ -12,19 +12,19 @@ Generate a fresh approach to problem solving
 ## Setting up the team
 Ensure a decision maker is on the team. Sell it in the following terms:
 
-# # We’ll make rapid progress
-# # It’s an experiment
-# # Explain what you will sacrifice to do this (in terms of existing commitments)
-# # It’s about focus
+# We’ll make rapid progress
+# It’s an experiment
+# Explain what you will sacrifice to do this (in terms of existing commitments)
+# It’s about focus
 
 The ideal team is seven people or fewer. Try to put together people who don’t usually work together. Consider the following roles:
-# # Decider
-# # Decider
-# # Policy expert
-# # Comms expert
-# # Frontline staff expert
-# # user expert
-# # Design expert
+# Decider
+# Decider
+# Policy expert
+# Comms expert
+# Frontline staff expert
+# user expert
+# Design expert
 
 Pick a facilitator, and try to find a troublemaker. If you need extra experts, schedule them for day one. 
 
@@ -37,6 +37,5 @@ Post-Its
 Sharpies
 A4 and A3 paper
 
-For inspiration
-[Speed up your team with a service blueprint](https://blog.practicalservicedesign.com/speed-up-your-team-with-a-service-blueprint-399a011121a?gi=37b3c961cab8)
+" We’ll make rapid progress It’s an experiment Explain what you will sacrifice to do this (in terms of existing commitments) It’s about focus":https://blog.practicalservicedesign.com/speed-up-your-team-with-a-service-blueprint-399a011121a#.sf3ezwel8
 
